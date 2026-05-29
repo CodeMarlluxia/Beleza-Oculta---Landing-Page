@@ -1,0 +1,38 @@
+:root {
+  --rose-50: #fdf4f7;
+  --rose-100: #f9e3ec;
+  --rose-200: #f2c3d6;
+  --rose-300: #e89cbd;
+  --rose-400: #d4729a;
+  --rose-500: #b8507a;
+  --rose-600: #963d61;
+  --mauve-300: #9b8ea6;
+  --mauve-400: #7d6e8a;
+  --mauve-500: #5e5070;
+  --mauve-600: #433858;
+  --cream-50: #fefcfa;
+  --cream-100: #faf5ef;
+  --cream-200: #f3e8d8;
+  --gold-300: #d4a96a;
+  --gold-400: #c49050;
+  --white: #ffffff;
+  --text-dark: #2a1f2e;
+  --text-mid: #5a4a62;
+  --text-light: #9a8aa6;
+
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Lato', sans-serif;
+  --font-accent: 'Playfair Display', Georgia, serif;
+
+  --shadow-soft: 0 4px 24px rgba(180, 120, 160, 0.12);
+  --shadow-card: 0 8px 40px rgba(150, 100, 130, 0.15);
+  --shadow-hero: 0 20px 60px rgba(100, 60, 90, 0.2);
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 40px;
+
+  --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}

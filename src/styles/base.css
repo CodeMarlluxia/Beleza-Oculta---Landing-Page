@@ -1,0 +1,179 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream-50);
+  color: var(--text-dark);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section-label {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--rose-400);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-dark);
+}
+
+.section-title em {
+  font-style: italic;
+  color: var(--rose-400);
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  color: var(--text-mid);
+  max-width: 520px;
+  margin-top: 16px;
+  line-height: 1.7;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 32px;
+  background: linear-gradient(135deg, var(--rose-400), var(--rose-500));
+  color: var(--white);
+  border-radius: 50px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 6px 24px rgba(180, 80, 120, 0.35);
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 32px rgba(180, 80, 120, 0.45);
+  background: linear-gradient(135deg, var(--rose-500), var(--rose-600));
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 30px;
+  border: 1.5px solid var(--rose-300);
+  color: var(--rose-500);
+  border-radius: 50px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: var(--transition);
+}
+
+.btn-secondary:hover {
+  background: var(--rose-50);
+  border-color: var(--rose-400);
+  transform: translateY(-2px);
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+  .container { padding: 0 16px; }
+}
+
+/* ── Lucide icons ── */
+.lucide-icon {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.btn-primary .lucide-icon,
+.btn-secondary .lucide-icon,
+.navbar-cta .lucide-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.service-icon .lucide-icon {
+  width: 28px;
+  height: 28px;
+  stroke: var(--rose-400);
+  stroke-width: 1.5;
+}
+
+.tip-icon-wrap .lucide-icon {
+  width: 26px;
+  height: 26px;
+  stroke: var(--rose-500);
+  stroke-width: 1.5;
+}
+
+.contact-info-icon .lucide-icon {
+  width: 22px;
+  height: 22px;
+  stroke: var(--rose-400);
+  stroke-width: 1.8;
+}
+
+.badge-icon .lucide-icon {
+  width: 20px;
+  height: 20px;
+  stroke: var(--rose-400);
+  stroke-width: 1.8;
+}
+
+.hero-label .lucide-icon {
+  width: 14px;
+  height: 14px;
+  stroke: var(--rose-400);
+}
+
+.star-icon {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: #d4a96a !important;
+  fill: #d4a96a !important;
+  stroke-width: 1 !important;
+}
+
+/* Footer social SVG icons */
+.footer-social-icon svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
